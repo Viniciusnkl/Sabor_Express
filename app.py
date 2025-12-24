@@ -1,8 +1,7 @@
 import os
 restaurantes = [{'Nome':'Seringueira', 'Categoria':'Comida Brasileira','Ativo':False},
                 {'Nome':'Japa','Categoria':'Japonesa','Ativo':True} ,
-                {'Nome':'Habibs','Categoria':'Arabe','Ativo':False},
-                {'Nome':'Pizza Hut','Categoria':'Pizza','Ativo':True} ]
+                {'Nome':'Habibs','Categoria':'Arabe','Ativo':False} ]
 
 
 def exibir_nome_programa():
